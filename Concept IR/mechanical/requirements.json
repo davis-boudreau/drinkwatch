@@ -1,0 +1,40 @@
+{
+  "revision": "IR-0.1",
+  "status": "Requirements and design inputs; not manufacturing dimensions",
+  "glass": {
+    "minimum_diameter_in": 2.75,
+    "maximum_diameter_in": 4.0,
+    "minimum_diameter_mm": 69.85,
+    "maximum_diameter_mm": 101.6,
+    "measurement_basis": "Assume outer rim diameter; verify diameter at actual strap contact height before CAD",
+    "shape": "Circular baseline; taper, rim lip, ovality and glass wall thickness to measure"
+  },
+  "filament": {
+    "user_owned": true,
+    "brand": "NinjaFlex",
+    "material_family": "TPU",
+    "manufacturer_nominal_shore_a": 85,
+    "user_reported_diameter_mm": 3.0,
+    "measured_diameter_mm": null,
+    "color": null,
+    "optical_opacity_at_940nm": "Not measured"
+  },
+  "printer": {
+    "model": null,
+    "extruder_type": null,
+    "nozzle_diameter_mm": null,
+    "build_volume_mm": null,
+    "material_profile": "Select after printer and actual filament diameter confirmation"
+  },
+  "strap": {
+    "concept": "Adjustable closure for coarse size range plus flexible expansion sections between rigid optical holders",
+    "optical_axis": "Above glass rim",
+    "closure_type": null,
+    "width_mm": null,
+    "wall_thickness_mm": null,
+    "allowable_operating_strain": null,
+    "pod_envelope_mm": null,
+    "maximum_glass_contact_force_n": null,
+    "final_emitter_receiver_count": null
+  }
+}

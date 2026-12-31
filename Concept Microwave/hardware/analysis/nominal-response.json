@@ -1,0 +1,25 @@
+{
+  "analog": {
+    "peak_gain_db": 70.014559256268,
+    "peak_frequency_hz": 15.153048036987016,
+    "lower_3db_hz": 2.8608823606272074,
+    "upper_3db_hz": 79.57011761401486,
+    "attenuation_at_500hz_relative_peak_db": -67.33830046387357
+  },
+  "50hz_mains": {
+    "peak_gain_db": 70.01261763317291,
+    "peak_frequency_hz": 15.092111322996931,
+    "lower_3db_hz": 2.8608823606272074,
+    "upper_3db_hz": 76.03262769401815,
+    "notch_at_center_db": -226.43009141335537,
+    "worst_notch_at_plus_minus_0.1hz_db": -66.79859015980173
+  },
+  "60hz_mains": {
+    "peak_gain_db": 70.01327037191436,
+    "peak_frequency_hz": 15.109496764218125,
+    "lower_3db_hz": 2.8608823606272074,
+    "upper_3db_hz": 78.20778752494296,
+    "notch_at_center_db": -249.2143138905725,
+    "worst_notch_at_plus_minus_0.1hz_db": -69.44429332875907
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "revision": "B",
+  "status": "Prototype - not bench validated",
+  "sensor": "MDU2000 C933801, 10.587 GHz, 3.0 V CW",
+  "sample_rate_hz": 1000,
+  "measured_sample_rate_hz": 1000.0,
+  "mains_hz": 60,
+  "notch_q": 10.0,
+  "notch_sections": 2,
+  "components": [
+    {"refs": ["R1", "R2", "R4", "R7"], "value": "10k", "si": 10000, "spec": "1%, 0.25 W metal film", "category": "Resistor"},
+    {"refs": ["R3", "R6"], "value": "1M", "si": 1000000, "spec": "1%, 0.25 W metal film", "category": "Resistor"},
+    {"refs": ["R5", "R8"], "value": "562k", "si": 562000, "spec": "1%, 0.25 W metal film", "category": "Resistor"},
+    {"refs": ["R9", "R10"], "value": "9.76k", "si": 9760, "spec": "1%, 0.25 W metal film", "category": "Resistor"},
+    {"refs": ["R11", "R12"], "value": "4.02k", "si": 4020, "spec": "1%, 0.25 W metal film", "category": "Resistor"},
+    {"refs": ["R13"], "value": "1k", "si": 1000, "spec": "1%, 0.25 W metal film", "category": "Resistor"},
+    {"refs": ["C1", "C6"], "value": "10u NP", "si": 0.00001, "spec": "Non-polar film preferred, >=16 V, <=10%; low leakage", "category": "Capacitor"},
+    {"refs": ["C2", "C7"], "value": "8.2u", "si": 0.0000082, "spec": "Low-leakage electrolytic, >=16 V; measure/select to +/-10%; positive at A_RC/B_RC", "category": "Capacitor polarized"},
+    {"refs": ["C3", "C10", "C14"], "value": "10u", "si": 0.00001, "spec": "Electrolytic >=16 V, 20%; positive at BIAS_RAW/5V/SENSOR_3V respectively", "category": "Capacitor polarized"},
+    {"refs": ["C4", "C9", "C13"], "value": "100n", "si": 0.0000001, "spec": "X7R ceramic >=16 V, 10%; local supply bypass", "category": "Capacitor"},
+    {"refs": ["C5", "C8"], "value": "2.4n", "si": 0.0000000024, "spec": "C0G/NP0 or film >=16 V, <=2%", "category": "Capacitor"},
+    {"refs": ["C11", "C12"], "value": "4.7u X7R", "si": 0.0000047, "spec": "X7R >=16 V on suitable adapter; >=1 uF effective at operating bias; regulator input/output", "category": "Capacitor"},
+    {"refs": ["C15"], "value": "120n film", "si": 0.00000012, "spec": "Film >=16 V, <=2%; low-Q Sallen-Key feedback", "category": "Capacitor"},
+    {"refs": ["C16", "C18"], "value": "100n film", "si": 0.0000001, "spec": "Film >=16 V, <=2%; Sallen-Key shunt", "category": "Capacitor"},
+    {"refs": ["C17"], "value": "680n film", "si": 0.00000068, "spec": "Film >=16 V, <=2%; high-Q Sallen-Key feedback", "category": "Capacitor"},
+    {"refs": ["C19"], "value": "100n", "si": 0.0000001, "spec": "C0G or film >=16 V, <=5%; ADC charge reservoir after R13", "category": "Capacitor"},
+    {"refs": ["U1", "U2"], "value": "MCP6024-E/P", "mpn": "MCP6024-E/P", "spec": "Microchip quad rail-to-rail op amp, PDIP-14; not LM324/LM358", "category": "IC"},
+    {"refs": ["U3"], "value": "MCP1700-3002E/TO", "mpn": "MCP1700-3002E/TO", "spec": "Microchip 3.0 V LDO, TO-92; 1=GND, 2=VIN, 3=VOUT", "category": "IC"},
+    {"refs": ["J1", "J2"], "value": "Conn_01x03", "spec": "2.54 mm 3-pin header; J1 is generic wiring connector, not module pinout", "category": "Connector"},
+    {"refs": ["J3"], "value": "Conn_01x02", "spec": "2.54 mm 2-pin filtered analog output / GND", "category": "Connector"},
+    {"refs": ["TP1", "TP2", "TP3", "TP4", "TP5", "TP6", "TP7", "TP8"], "value": "TestPoint", "spec": "Wire loop or 2.54 mm test pin; see assembly test-point table", "category": "Test point"}
+  ]
+}

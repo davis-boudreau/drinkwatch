@@ -1,0 +1,1406 @@
+{
+  "status": "Relocation inventory; later documentation edits listed separately.",
+  "files": [
+    {
+      "old": "hardware\\bom.csv",
+      "new": "Concept Microwave\\hardware\\bom.csv",
+      "sha256": "9506b171779ae544dc30fb70f589227b6b198ddacb36c92f404b60cfe8bc58f5"
+    },
+    {
+      "old": "hardware\\bom.md",
+      "new": "Concept Microwave\\hardware\\bom.md",
+      "sha256": "699e70388182d71427d4a92fcc4f9399d45bfe5b8f9eccb72d1fc0c7edc1a740"
+    },
+    {
+      "old": "hardware\\design.json",
+      "new": "Concept Microwave\\hardware\\design.json",
+      "sha256": "7d7ff4da9f11cced701789d62d28b5e1cd123482164ddf50ba1726c3846bbad2"
+    },
+    {
+      "old": "hardware\\expected-connections.json",
+      "new": "Concept Microwave\\hardware\\expected-connections.json",
+      "sha256": "47d40b9f23b88144fc79e807929e58fb71de2e1a4605822a8f57c3a8949c0f97"
+    },
+    {
+      "old": "hardware\\analysis\\nominal-response.csv",
+      "new": "Concept Microwave\\hardware\\analysis\\nominal-response.csv",
+      "sha256": "b0edee38e14dc0b86c38dc774ce4a7ae0b4bbad2e321f1e377bb153a5bb01d98"
+    },
+    {
+      "old": "hardware\\analysis\\nominal-response.json",
+      "new": "Concept Microwave\\hardware\\analysis\\nominal-response.json",
+      "sha256": "8031f0a2cd13bf64005f74d3e3f2b1543885675167b81386cf9df007e61c93e9"
+    },
+    {
+      "old": "hardware\\analysis\\notch-coefficients.json",
+      "new": "Concept Microwave\\hardware\\analysis\\notch-coefficients.json",
+      "sha256": "1e9ccebcf770674836b14e20f0a9d77cfd141ffe3291e54415c2c2a64d7c1fad"
+    },
+    {
+      "old": "hardware\\analysis\\README.md",
+      "new": "Concept Microwave\\hardware\\analysis\\README.md",
+      "sha256": "c56ab3b6a38e4bab88b90e8ebd68af05ad40b970177447d9b685b9b6a91e187c"
+    },
+    {
+      "old": "hardware\\drinkwatch\\drinkwatch.kicad_prl",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\drinkwatch.kicad_prl",
+      "sha256": "5c9600ed13f309290f521ac5b5269db1ad0e93899200003fcaf48c537f07270f"
+    },
+    {
+      "old": "hardware\\drinkwatch\\drinkwatch.kicad_pro",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\drinkwatch.kicad_pro",
+      "sha256": "c6790b148c66cb0327c4bd7704cd02f2316fa471ef60230c91d7b1f28f26ac78"
+    },
+    {
+      "old": "hardware\\drinkwatch\\drinkwatch.kicad_sch",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\drinkwatch.kicad_sch",
+      "sha256": "0b566a982f571828dd42ccee347b4aa397e2bd2cabd8114837e0bed186cc26a1"
+    },
+    {
+      "old": "hardware\\drinkwatch\\Drinkwatch.kicad_sym",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\Drinkwatch.kicad_sym",
+      "sha256": "881cf535418b08e6e244a17ccb5927739ccb0545fc538fa5cf14601ffb790b30"
+    },
+    {
+      "old": "hardware\\drinkwatch\\drinkwatch.pdf",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\drinkwatch.pdf",
+      "sha256": "6f35730cf759ce08301286995409b6f0d7d3b427779c27f4103ffad48c6c057a"
+    },
+    {
+      "old": "hardware\\drinkwatch\\filters.kicad_sch",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\filters.kicad_sch",
+      "sha256": "33a86ce395db0954b9a579412f260038a37dd687e85608142c0b287ebc040ed4"
+    },
+    {
+      "old": "hardware\\drinkwatch\\sym-lib-table",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\sym-lib-table",
+      "sha256": "de77eaf5338f9a8facc14e556dcd724083d8171a6e5f006d340acdc541bbe85e"
+    },
+    {
+      "old": "hardware\\drinkwatch\\~drinkwatch.kicad_pro.lck",
+      "new": "Concept Microwave\\archive-metadata\\kicad-session\\~drinkwatch.kicad_pro.lck",
+      "sha256": "1e68fa06d5802e6b28bb215185dd4199a9ab3de53bb9f6011225e732c68035cd",
+      "note": "Copied session metadata retained outside relocated KiCad project"
+    },
+    {
+      "old": "hardware\\drinkwatch\\~drinkwatch.kicad_sch.lck",
+      "new": "Concept Microwave\\archive-metadata\\kicad-session\\~drinkwatch.kicad_sch.lck",
+      "sha256": "1e68fa06d5802e6b28bb215185dd4199a9ab3de53bb9f6011225e732c68035cd",
+      "note": "Copied session metadata retained outside relocated KiCad project"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.gitignore",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.gitignore",
+      "sha256": "c3312a64286ddc9011adb4ecbf90e1611d7f2c4653af14d2849fb7da2ea90421"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\drinkwatch.kicad_sch",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\drinkwatch.kicad_sch",
+      "sha256": "f2485e60256250b3b3d08c267806c8ce412abccbbb001897835de00e9e8e307e"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\filters.kicad_sch",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\filters.kicad_sch",
+      "sha256": "c13ec0a232016ab37b146a0b83075cebcb808c211cbf126bd02580751b44a679"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\README.txt",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\README.txt",
+      "sha256": "15b177287f6d16d6517fbc6a27d7124d206fc05eed3dec20ae0b524fe2955c35"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\config",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\config",
+      "sha256": "c877f343674ad9b00866835132bc23c020e6ec1fabfa4194962982e9d543d7c9"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\description",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\description",
+      "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\HEAD",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\HEAD",
+      "sha256": "f6f2b945f6c411b02ba3da9c7ace88dcf71b6af65ba2e0d89aa82900042b5a10"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\index",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\index",
+      "sha256": "e9b43d5573e7005b01e534779ef158964b928fe416baf10759fcda460f620b28"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\hooks\\README.sample",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\hooks\\README.sample",
+      "sha256": "7319d7f1803fda2b3416143e426b9ec4c3c3c817c75188b2b82cb3e68ff293ab"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\info\\exclude",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\info\\exclude",
+      "sha256": "fdb7dc7be17051c3c5067cdf2b8fdf2ca3a8daf2b5e91f34c6ce1ff3a94c5f6a"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\logs\\HEAD",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\logs\\HEAD",
+      "sha256": "1af440203032f502b2f75862a84322dd2ed9c2e2a7843ebd3f556cfc80491390"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\refs\\heads\\master",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\refs\\heads\\master",
+      "sha256": "b235941e4c014f007ba034922059d807018fef34eafa5125b3ffc9f4036e187b"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\objects\\11\\b3542c2356ef8534fcea7c4bd98c60a81fa60b",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\objects\\11\\b3542c2356ef8534fcea7c4bd98c60a81fa60b",
+      "sha256": "b5049f331fd4d20e481fa8e8acb1e4481bf94196999067f642a35a3fea3ee23f"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\objects\\1f\\252123522c34d52b21f974e612c5b7b68270db",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\objects\\1f\\252123522c34d52b21f974e612c5b7b68270db",
+      "sha256": "3c6cbfb4f2023ff527aec7574f864841a83924398d5f029a34b2a52a448aa646"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\objects\\66\\2e7f9840d7438dd9c0036945317204897ec44f",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\objects\\66\\2e7f9840d7438dd9c0036945317204897ec44f",
+      "sha256": "20add7a1559d20c05a99769d960fe04cfd8079947ab7ff72663c3afdb48d148a"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\objects\\fc\\2e6a826f6c715c15a6fa77babaa9e725b374d0",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\objects\\fc\\2e6a826f6c715c15a6fa77babaa9e725b374d0",
+      "sha256": "13bc2612a81368ac1a655e6eedbca286f44f9fe04f362028f49cce25c5e837c2"
+    },
+    {
+      "old": "hardware\\drinkwatch\\.history\\.git\\logs\\refs\\heads\\master",
+      "new": "Concept Microwave\\hardware\\drinkwatch\\.history\\.git\\logs\\refs\\heads\\master",
+      "sha256": "1af440203032f502b2f75862a84322dd2ed9c2e2a7843ebd3f556cfc80491390"
+    },
+    {
+      "old": "docs\\concepts\\expandable-rim-v1-prompt.md",
+      "new": "Concept IR\\docs\\concepts\\expandable-rim-v1-prompt.md",
+      "sha256": "c0603df2c23146425225c9bdd9dbbd98654bc4575add26121d4cbc575d823445"
+    },
+    {
+      "old": "docs\\concepts\\expandable-rim-v1.md",
+      "new": "Concept IR\\docs\\concepts\\expandable-rim-v1.md",
+      "sha256": "f3035655a3a6695ae79cd31861a5856b21b49a0774811d941cb648a76094c9a1"
+    },
+    {
+      "old": "docs\\concepts\\expandable-rim-v1.png",
+      "new": "Concept IR\\docs\\concepts\\expandable-rim-v1.png",
+      "sha256": "167603d34a9ec72a902d7e5a3cab6690ee3f5a3831836b2063b923a48a3f0caa"
+    },
+    {
+      "old": "firmware\\drinkwatch_prototype\\acquisition_config.h",
+      "new": "Concept Microwave\\firmware\\drinkwatch_prototype\\acquisition_config.h",
+      "sha256": "e8bf059fb7aeeab737a4fe0300ae78158903b36e8d0f72ba687d2cddf55d9065"
+    },
+    {
+      "old": "firmware\\drinkwatch_prototype\\drinkwatch_prototype.ino",
+      "new": "Concept Microwave\\firmware\\drinkwatch_prototype\\drinkwatch_prototype.ino",
+      "sha256": "c84bd39c0d7b53fb77da366cac1b230ab7e7b7c6a05a9fcda1b11285243c37cb"
+    },
+    {
+      "old": "firmware\\drinkwatch_prototype\\signal_processing.h",
+      "new": "Concept Microwave\\firmware\\drinkwatch_prototype\\signal_processing.h",
+      "sha256": "65da7a7b5f87cb2fbe3d48f8801318e78e285a75aca054b65d8f1af0160901e9"
+    },
+    {
+      "old": "docs\\assembly.md",
+      "new": "Concept Microwave\\docs\\assembly.md",
+      "sha256": "636c843941764e0fe6296e4eb2c2178b6b424af8953d95b6a2aadd7bc7f8c2b3"
+    },
+    {
+      "old": "docs\\data-format.md",
+      "new": "Concept Microwave\\docs\\data-format.md",
+      "sha256": "ed3227b932e6cf0da85e917af06e758cecb34372923c9e9ac7abd2ccce96d2b0"
+    },
+    {
+      "old": "docs\\design.md",
+      "new": "Concept Microwave\\docs\\design.md",
+      "sha256": "a955795ff5543f3d413d6924c934d1d1d120c5068b93649ab0c6897c9f1c7a7f"
+    },
+    {
+      "old": "docs\\testing.md",
+      "new": "Concept Microwave\\docs\\testing.md",
+      "sha256": "b59255488a8bde7160ed3cccf70ebdf82065b1da3960c2d516a6ca1ebcd039fa"
+    },
+    {
+      "old": "docs\\verification-record.md",
+      "new": "Concept Microwave\\docs\\verification-record.md",
+      "sha256": "23074c9baeb2328408671188987aa6f7242c6624b58fe5b2e4da9e84f6c33889"
+    },
+    {
+      "old": "docs\\archive\\amplifier-review-revA.md",
+      "new": "Concept Microwave\\docs\\archive\\amplifier-review-revA.md",
+      "sha256": "b8417fddd62360e51065becc450820cfdc218a31ba88ac948145b82a6732bab2"
+    },
+    {
+      "old": "docs\\reference\\MDU2000-product-datasheet.pdf",
+      "new": "Concept Microwave\\docs\\reference\\MDU2000-product-datasheet.pdf",
+      "sha256": "1562754b45af2cb23dc71ee1913b51cbf482a30108acbe1ce77750eb46b21bd5"
+    },
+    {
+      "old": "docs\\reference\\microwave-solutions-application-note.pdf",
+      "new": "Concept Microwave\\docs\\reference\\microwave-solutions-application-note.pdf",
+      "sha256": "bec34a871da56bb97bccecb007011f55ee79c05394bc64d50476dab02286f8c4"
+    },
+    {
+      "old": "data\\README.md",
+      "new": "Concept Microwave\\data\\README.md",
+      "sha256": "289e240afdd16712f698e56c01ec7f00e3a2d13814c4f4fb4a17181d6b2cc614"
+    },
+    {
+      "old": "tools\\analyze_design.py",
+      "new": "Concept Microwave\\tools\\analyze_design.py",
+      "sha256": "6427f1c20c84c4cc2fdfdafa423258ab7a87e5a7df95354ced6365a4591bdf36"
+    },
+    {
+      "old": "tools\\capture.py",
+      "new": "Concept Microwave\\tools\\capture.py",
+      "sha256": "84ebd3b7389af08729e8a08de434b82c3569c31d7186e7c9e54e3237db3a6fbe"
+    },
+    {
+      "old": "tools\\check_netlist.py",
+      "new": "Concept Microwave\\tools\\check_netlist.py",
+      "sha256": "204767cf4eaf867472c1513912640eb30446f279795ebbebaa2b4cf00bfd77f2"
+    },
+    {
+      "old": "tools\\generate_hardware.py",
+      "new": "Concept Microwave\\tools\\generate_hardware.py",
+      "sha256": "6a524cc8a5ac485ffe80d261f39ff98d6e14448f99eef0b27747f32d1e850060"
+    },
+    {
+      "old": "tools\\requirements.txt",
+      "new": "Concept Microwave\\tools\\requirements.txt",
+      "sha256": "b443cb420fe3ed0a61d052ca2ebba81e144ac16c5b7a167bed84c9b9ec9c3b48"
+    },
+    {
+      "old": "tools\\__pycache__\\analyze_design.cpython-315.pyc",
+      "new": "Concept Microwave\\tools\\__pycache__\\analyze_design.cpython-315.pyc",
+      "sha256": "1201b3b59abec718eaa064faa24e2ee5e8f0e982f1775bc6cb6dd9949c4ed7f7"
+    },
+    {
+      "old": "tools\\__pycache__\\capture.cpython-315.pyc",
+      "new": "Concept Microwave\\tools\\__pycache__\\capture.cpython-315.pyc",
+      "sha256": "641874f4cc4ad60fe59db3bfbc4e267544da7c4b62c1cfa2cd9c8adb002d967b"
+    },
+    {
+      "old": "tests\\test_electronics.py",
+      "new": "Concept Microwave\\tests\\test_electronics.py",
+      "sha256": "111ed5217b3630b00d89f4af552436487daca612a37bbc62f4779da76bdd9747"
+    },
+    {
+      "old": "tests\\__pycache__\\test_electronics.cpython-315.pyc",
+      "new": "Concept Microwave\\tests\\__pycache__\\test_electronics.cpython-315.pyc",
+      "sha256": "f1f270db0d2718ee98d79316e9ea5088148910679e20804ae6c561282efb6600"
+    },
+    {
+      "old": "build\\capture-fixture.bin",
+      "new": "Concept Microwave\\build\\capture-fixture.bin",
+      "sha256": "1915f540caa436f9993b82cf6e4a62e34bcadc64553947aaa3c7585af0d45094"
+    },
+    {
+      "old": "build\\capture-fixture.csv",
+      "new": "Concept Microwave\\build\\capture-fixture.csv",
+      "sha256": "26f43ae0708fffb7384e0e4dff98aee79b4fdb41e795ebf0447e756a51b045b2"
+    },
+    {
+      "old": "build\\capture-fixture.metadata.json",
+      "new": "Concept Microwave\\build\\capture-fixture.metadata.json",
+      "sha256": "cd0cc89899f1a809cb9595efdae553afb11c7a08fc49c71b03d7f9cc2707bc88"
+    },
+    {
+      "old": "build\\drinkwatch.xml",
+      "new": "Concept Microwave\\build\\drinkwatch.xml",
+      "sha256": "54f96e9eba420f858fdb6494022e05db16007bcc6cd4b2afd369a45263b54a19"
+    },
+    {
+      "old": "build\\erc.json",
+      "new": "Concept Microwave\\build\\erc.json",
+      "sha256": "f9b8ea21b9253f3a4ace1448311381ab06d56bc305831c08fd8ff77e38da5004"
+    },
+    {
+      "old": "build\\schematic-page-1-final.png",
+      "new": "Concept Microwave\\build\\schematic-page-1-final.png",
+      "sha256": "00491509ffb17172e8816ea48304403dfa6cfff7f65fe0612b6e9571a48cb639"
+    },
+    {
+      "old": "build\\schematic-page-1.png",
+      "new": "Concept Microwave\\build\\schematic-page-1.png",
+      "sha256": "fd0f30b10c06a4802c00bce4dc7794186085368605bfc8d4f7d536b0bfe28d3c"
+    },
+    {
+      "old": "build\\schematic-page-2.png",
+      "new": "Concept Microwave\\build\\schematic-page-2.png",
+      "sha256": "34fd608ca729a871ebd83a232376e8992b31538696fa50eb281628643071c485"
+    },
+    {
+      "old": "build\\schematic-preview\\drinkwatch-Anti-alias and ADC.svg",
+      "new": "Concept Microwave\\build\\schematic-preview\\drinkwatch-Anti-alias and ADC.svg",
+      "sha256": "dbc6192c3bdceed1ace8b100c0acafff18292573a6d9b6f4d7d7202a6e48a72b"
+    },
+    {
+      "old": "build\\schematic-preview\\drinkwatch.svg",
+      "new": "Concept Microwave\\build\\schematic-preview\\drinkwatch.svg",
+      "sha256": "38a22b054b92b87d4d9f387dad833d2503db70fd50b45741cad0a149b26be697"
+    },
+    {
+      "old": "build\\uno\\build.options.json",
+      "new": "Concept Microwave\\build\\uno\\build.options.json",
+      "sha256": "5b35ad907655f2686e748cfc528d73eb5a6c3d5189e939dbaedbe9fe092577a5"
+    },
+    {
+      "old": "build\\uno\\compile_commands.json",
+      "new": "Concept Microwave\\build\\uno\\compile_commands.json",
+      "sha256": "5442e1ab72115320c881ca54bc4b93f8e093508c870e5c586fbc7ede44d11ce2"
+    },
+    {
+      "old": "build\\uno\\drinkwatch_prototype.ino.eep",
+      "new": "Concept Microwave\\build\\uno\\drinkwatch_prototype.ino.eep",
+      "sha256": "788e5ffc44ae4ee912fe01f495951f96b0accd5705e184dcaea197d8b64856a6"
+    },
+    {
+      "old": "build\\uno\\drinkwatch_prototype.ino.elf",
+      "new": "Concept Microwave\\build\\uno\\drinkwatch_prototype.ino.elf",
+      "sha256": "cdcf0e05e1aea5338eb34b47fe794ee753f9e80ebc3a54d4c72850319a5d505c"
+    },
+    {
+      "old": "build\\uno\\drinkwatch_prototype.ino.hex",
+      "new": "Concept Microwave\\build\\uno\\drinkwatch_prototype.ino.hex",
+      "sha256": "f19c1a3876e53d6c52058985559aa41390f174089d9540d19eb7207aead9891f"
+    },
+    {
+      "old": "build\\uno\\drinkwatch_prototype.ino.with_bootloader.bin",
+      "new": "Concept Microwave\\build\\uno\\drinkwatch_prototype.ino.with_bootloader.bin",
+      "sha256": "23a24059d861819dd5bdb354992d818393479b1c07eb21b97ad49d1846bc49a6"
+    },
+    {
+      "old": "build\\uno\\drinkwatch_prototype.ino.with_bootloader.hex",
+      "new": "Concept Microwave\\build\\uno\\drinkwatch_prototype.ino.with_bootloader.hex",
+      "sha256": "3c7236d98b472cc50dc1b7e3a63dfeef89c669b3a722244ffbdfa45087472eea"
+    },
+    {
+      "old": "build\\uno\\includes.cache",
+      "new": "Concept Microwave\\build\\uno\\includes.cache",
+      "sha256": "81404d94d42b98f0b077a257c97522ef90fe07d0410dc9ee157d0d4e25005f23"
+    },
+    {
+      "old": "build\\uno\\libraries.cache",
+      "new": "Concept Microwave\\build\\uno\\libraries.cache",
+      "sha256": "04d6d83b5676438d887d119a45ca1210616a40548b59d14d0ab8a4521b37d784"
+    },
+    {
+      "old": "build\\uno50\\build.options.json",
+      "new": "Concept Microwave\\build\\uno50\\build.options.json",
+      "sha256": "f4659502634f342ba8e42985baba013e6e3e1ed3e29ce072d09818f9173ca053"
+    },
+    {
+      "old": "build\\uno50\\compile_commands.json",
+      "new": "Concept Microwave\\build\\uno50\\compile_commands.json",
+      "sha256": "cecb972fe36fee1e7308d6a55c533376a4253992e8c3f53781c5d8b0700bb1c1"
+    },
+    {
+      "old": "build\\uno50\\drinkwatch_prototype.ino.eep",
+      "new": "Concept Microwave\\build\\uno50\\drinkwatch_prototype.ino.eep",
+      "sha256": "788e5ffc44ae4ee912fe01f495951f96b0accd5705e184dcaea197d8b64856a6"
+    },
+    {
+      "old": "build\\uno50\\drinkwatch_prototype.ino.elf",
+      "new": "Concept Microwave\\build\\uno50\\drinkwatch_prototype.ino.elf",
+      "sha256": "d70d961015b68745dc9825f706a7ab675485f589f67337f4221876af13533e5c"
+    },
+    {
+      "old": "build\\uno50\\drinkwatch_prototype.ino.hex",
+      "new": "Concept Microwave\\build\\uno50\\drinkwatch_prototype.ino.hex",
+      "sha256": "269eaa63a24c0001db8ae463dee7ae6fe534866338cb95d0f926f9014d0d3fda"
+    },
+    {
+      "old": "build\\uno50\\drinkwatch_prototype.ino.with_bootloader.bin",
+      "new": "Concept Microwave\\build\\uno50\\drinkwatch_prototype.ino.with_bootloader.bin",
+      "sha256": "5f5da6b96822036c70fd0d5a020a3b998f0aac8ef9e5697acd1edd85772b7f89"
+    },
+    {
+      "old": "build\\uno50\\drinkwatch_prototype.ino.with_bootloader.hex",
+      "new": "Concept Microwave\\build\\uno50\\drinkwatch_prototype.ino.with_bootloader.hex",
+      "sha256": "2db656b6a36c34748014cc5f93305b62e1c4c80af91d3928834a88497d297399"
+    },
+    {
+      "old": "build\\uno50\\includes.cache",
+      "new": "Concept Microwave\\build\\uno50\\includes.cache",
+      "sha256": "a33c62922cc2cd9b502d7fb757e9dc916861f15753ca2044f7b4683c9512d253"
+    },
+    {
+      "old": "build\\uno50\\libraries.cache",
+      "new": "Concept Microwave\\build\\uno50\\libraries.cache",
+      "sha256": "04d6d83b5676438d887d119a45ca1210616a40548b59d14d0ab8a4521b37d784"
+    },
+    {
+      "old": "build\\uno60\\build.options.json",
+      "new": "Concept Microwave\\build\\uno60\\build.options.json",
+      "sha256": "5b35ad907655f2686e748cfc528d73eb5a6c3d5189e939dbaedbe9fe092577a5"
+    },
+    {
+      "old": "build\\uno60\\compile_commands.json",
+      "new": "Concept Microwave\\build\\uno60\\compile_commands.json",
+      "sha256": "26a1d6d1c5e282e0ec359b563041cdfb09f49e7b990e318c6cd22e256461cf2f"
+    },
+    {
+      "old": "build\\uno60\\drinkwatch_prototype.ino.eep",
+      "new": "Concept Microwave\\build\\uno60\\drinkwatch_prototype.ino.eep",
+      "sha256": "788e5ffc44ae4ee912fe01f495951f96b0accd5705e184dcaea197d8b64856a6"
+    },
+    {
+      "old": "build\\uno60\\drinkwatch_prototype.ino.elf",
+      "new": "Concept Microwave\\build\\uno60\\drinkwatch_prototype.ino.elf",
+      "sha256": "ae2d3a0f2cfc0dc7b400fd937c90ef3e05f85bba10d54318d9f1d5322ffe6258"
+    },
+    {
+      "old": "build\\uno60\\drinkwatch_prototype.ino.hex",
+      "new": "Concept Microwave\\build\\uno60\\drinkwatch_prototype.ino.hex",
+      "sha256": "75df2b34382510ce4c314a7eef33cd75013b85b657b2e0ea9cbf0b4e28749948"
+    },
+    {
+      "old": "build\\uno60\\drinkwatch_prototype.ino.with_bootloader.bin",
+      "new": "Concept Microwave\\build\\uno60\\drinkwatch_prototype.ino.with_bootloader.bin",
+      "sha256": "3f62d7d3335f3f89b8cd305cf4ac34d25ecfae33d5eb7e92972e7c7f51f16fa9"
+    },
+    {
+      "old": "build\\uno60\\drinkwatch_prototype.ino.with_bootloader.hex",
+      "new": "Concept Microwave\\build\\uno60\\drinkwatch_prototype.ino.with_bootloader.hex",
+      "sha256": "76ae79cce876afbd9dc7a7cb3e1bbd1075d7060447bd43b37372129524a65fc5"
+    },
+    {
+      "old": "build\\uno60\\includes.cache",
+      "new": "Concept Microwave\\build\\uno60\\includes.cache",
+      "sha256": "40c4b229cd5fcc9bc6005c4a4b90e811975cc52aa01d4aad3564eec64abd5e4d"
+    },
+    {
+      "old": "build\\uno60\\libraries.cache",
+      "new": "Concept Microwave\\build\\uno60\\libraries.cache",
+      "sha256": "04d6d83b5676438d887d119a45ca1210616a40548b59d14d0ab8a4521b37d784"
+    },
+    {
+      "old": "build\\uno60\\core\\abi.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\abi.cpp.d",
+      "sha256": "3073f28d0a510d5677876cb77a99b821884a7f0e785bfaf49dcaf180a30406e9"
+    },
+    {
+      "old": "build\\uno60\\core\\abi.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\abi.cpp.o",
+      "sha256": "193bd1d1c463c4a1e50d7537adae18b47370ba87de74285ea872216b5d279faa"
+    },
+    {
+      "old": "build\\uno60\\core\\CDC.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\CDC.cpp.d",
+      "sha256": "14bd459f7475fb73bd4361dfd066dc3af4fa516aa2b3c19eb44d931f0aefce07"
+    },
+    {
+      "old": "build\\uno60\\core\\CDC.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\CDC.cpp.o",
+      "sha256": "f6d6bdba35726face7aa0e21ddbb2e98a62426385322f03bc6cf249383089d04"
+    },
+    {
+      "old": "build\\uno60\\core\\core.a",
+      "new": "Concept Microwave\\build\\uno60\\core\\core.a",
+      "sha256": "f827763f2426f09475aa45ceabd5ca2fb1052e692901a9070fc656b0a93dd2ca"
+    },
+    {
+      "old": "build\\uno60\\core\\HardwareSerial.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\HardwareSerial.cpp.d",
+      "sha256": "c42b7d6f1a47761c42cb78825f52a4144a7de880901793e678999fab4f693774"
+    },
+    {
+      "old": "build\\uno60\\core\\HardwareSerial.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\HardwareSerial.cpp.o",
+      "sha256": "15f76f1ef7ad60d4f2d887d71e74bbb370e968c62f5267fb71cf7c412d6373cc"
+    },
+    {
+      "old": "build\\uno60\\core\\HardwareSerial0.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\HardwareSerial0.cpp.d",
+      "sha256": "33e1a9d70857b9d254de5e2156e02b9eada6dd836a281bde17e274ea68b3c509"
+    },
+    {
+      "old": "build\\uno60\\core\\HardwareSerial0.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\HardwareSerial0.cpp.o",
+      "sha256": "521f9c85c5627601484a4e83ea378115954213a0c554b070408d827eef26ba6e"
+    },
+    {
+      "old": "build\\uno60\\core\\HardwareSerial1.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\HardwareSerial1.cpp.d",
+      "sha256": "6ec38e5d23033f3c7030585db179c47b6a8be74d2aa4d0ff9131a3e727c9724d"
+    },
+    {
+      "old": "build\\uno60\\core\\HardwareSerial1.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\HardwareSerial1.cpp.o",
+      "sha256": "998cbf3cab878bb2384334d5dc5b465cb915435af0c5cd2bda5fd960c6f83035"
+    },
+    {
+      "old": "build\\uno60\\core\\HardwareSerial2.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\HardwareSerial2.cpp.d",
+      "sha256": "40056eb499fa32576b62b113fc6eca452dbaeedcaaab922899ce9180d4357cda"
+    },
+    {
+      "old": "build\\uno60\\core\\HardwareSerial2.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\HardwareSerial2.cpp.o",
+      "sha256": "07570697727181f8789ad7f93f0e1dfa14f31826ce166035c9bf10b01af5a122"
+    },
+    {
+      "old": "build\\uno60\\core\\HardwareSerial3.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\HardwareSerial3.cpp.d",
+      "sha256": "b1127d986a1ffff908d69598d4090eaa7dff1be154f51983af12b1d08ec55a26"
+    },
+    {
+      "old": "build\\uno60\\core\\HardwareSerial3.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\HardwareSerial3.cpp.o",
+      "sha256": "411ef588a7c1ab6197015a6c0f952f61f354ff9fabf79acf4eb481d72cad1928"
+    },
+    {
+      "old": "build\\uno60\\core\\hooks.c.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\hooks.c.d",
+      "sha256": "d796427327dea62aef268f3abe7dc0966e5ab4bc36e13b75692b534073e959cb"
+    },
+    {
+      "old": "build\\uno60\\core\\hooks.c.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\hooks.c.o",
+      "sha256": "fd4cd70be822a1c3a78dd5f9fc40f7296d442ece65af51c1aa63a810776cddeb"
+    },
+    {
+      "old": "build\\uno60\\core\\IPAddress.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\IPAddress.cpp.d",
+      "sha256": "eb02b5a81478316aac45e8b20882dee7934964eb79f936d88ba9e6f7e8d7dbc3"
+    },
+    {
+      "old": "build\\uno60\\core\\IPAddress.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\IPAddress.cpp.o",
+      "sha256": "0d6e02e66ac191e40d9c081c23023c1970038a3f7a23440f3aae2f90c83069f0"
+    },
+    {
+      "old": "build\\uno60\\core\\main.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\main.cpp.d",
+      "sha256": "b21e70ec279024d8b9ab1bcdd6e51230113ef2b76351c828338a4b959cce64fd"
+    },
+    {
+      "old": "build\\uno60\\core\\main.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\main.cpp.o",
+      "sha256": "2e2f22cecb2fad1f8fcc1b169dbe274d07d4747d3da1d19666cfd650a53a58fc"
+    },
+    {
+      "old": "build\\uno60\\core\\new.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\new.cpp.d",
+      "sha256": "1bb5b138116b03f46ddd4bc1ad7a5a2e2274b037ccdb6e64cc3db20fb80ae042"
+    },
+    {
+      "old": "build\\uno60\\core\\new.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\new.cpp.o",
+      "sha256": "d9eb99037dbde5bdfdf6ff0b3ddc681799d05395193290465202cce454e7b808"
+    },
+    {
+      "old": "build\\uno60\\core\\PluggableUSB.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\PluggableUSB.cpp.d",
+      "sha256": "89105d8ef137999d0deda77e98894103924a89ad05e2ef8a4c3593dceb729a83"
+    },
+    {
+      "old": "build\\uno60\\core\\PluggableUSB.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\PluggableUSB.cpp.o",
+      "sha256": "dbfe66df3943f4a3aef3665c56867b07366183197c816c4afb82a47a8ff92257"
+    },
+    {
+      "old": "build\\uno60\\core\\Print.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\Print.cpp.d",
+      "sha256": "832fd2e84d8b532243e7f52670cfca1f15c11275692f5d82ecaeb58a47ee7c03"
+    },
+    {
+      "old": "build\\uno60\\core\\Print.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\Print.cpp.o",
+      "sha256": "eb66403ccb651976347d9605e6c9c3f3530d89dfee7b41d38b2ffdfa504714e3"
+    },
+    {
+      "old": "build\\uno60\\core\\Stream.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\Stream.cpp.d",
+      "sha256": "e9d5ca87cd20dc16162adb6c06bddc04c075ad37a3acd9bf720a5bb46afe67e5"
+    },
+    {
+      "old": "build\\uno60\\core\\Stream.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\Stream.cpp.o",
+      "sha256": "d43ff134fd5c62bf28a2c00917204e8ee9a9345239fa971292b20c8109ab59aa"
+    },
+    {
+      "old": "build\\uno60\\core\\Tone.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\Tone.cpp.d",
+      "sha256": "50f74a8d23cb466557905a4de654add553829ae4435dd6b018650771d18bebc3"
+    },
+    {
+      "old": "build\\uno60\\core\\Tone.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\Tone.cpp.o",
+      "sha256": "4d096bb06332925f5d718409558d27f2b6032b6221295d61e2f5f8f6b1b5621c"
+    },
+    {
+      "old": "build\\uno60\\core\\USBCore.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\USBCore.cpp.d",
+      "sha256": "c41035b74d189bc0b8e62748ec7338367ad56c3e2743e9febf3333e4944c5201"
+    },
+    {
+      "old": "build\\uno60\\core\\USBCore.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\USBCore.cpp.o",
+      "sha256": "813c7485e76cf1bbd44fde6ff2f9204b000ee51a3d8c6c7124499ee5aade9d69"
+    },
+    {
+      "old": "build\\uno60\\core\\WInterrupts.c.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\WInterrupts.c.d",
+      "sha256": "b6b9de807829791d816391e996e37de13fe9add89114ba9009c06e6965798015"
+    },
+    {
+      "old": "build\\uno60\\core\\WInterrupts.c.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\WInterrupts.c.o",
+      "sha256": "5144ea7e93dd993c10610e4cdaf4c9a67efc42f7d25cff73e341cc7c57f8b9ba"
+    },
+    {
+      "old": "build\\uno60\\core\\wiring.c.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\wiring.c.d",
+      "sha256": "236154053fea515a022ba8a188cb9733149c5fe15f79733c962c2efd8fd181d0"
+    },
+    {
+      "old": "build\\uno60\\core\\wiring.c.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\wiring.c.o",
+      "sha256": "b3fbc0767a6cf834e033af5b48181acf0b6fd23ef2a46798617c351a2afb2e7c"
+    },
+    {
+      "old": "build\\uno60\\core\\wiring_analog.c.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\wiring_analog.c.d",
+      "sha256": "5901660c3a0ee305d72ee99be64cb9663905b1ff54dd37aad83271e895b12971"
+    },
+    {
+      "old": "build\\uno60\\core\\wiring_analog.c.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\wiring_analog.c.o",
+      "sha256": "006bf59e2ce315fe5edfb4544c7cd197356caf1b1b62babc0566d6c91449bde9"
+    },
+    {
+      "old": "build\\uno60\\core\\wiring_digital.c.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\wiring_digital.c.d",
+      "sha256": "a868ccdde04d45ca28094ad82360a37e684faa758586ddc7eabada7644908bb3"
+    },
+    {
+      "old": "build\\uno60\\core\\wiring_digital.c.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\wiring_digital.c.o",
+      "sha256": "c63e104ee7aa4ea3b64ad9e64a859f31c7f78282923a7e8c4e82ead674d0c668"
+    },
+    {
+      "old": "build\\uno60\\core\\wiring_pulse.c.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\wiring_pulse.c.d",
+      "sha256": "27f902ae1b1e2619ae7d184c9c0e9931795a65d257bc1daf5aaf1f7702771846"
+    },
+    {
+      "old": "build\\uno60\\core\\wiring_pulse.c.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\wiring_pulse.c.o",
+      "sha256": "936674f83fd91f8701b2b8b68af7115648b834a6e6a71633722096868d9580e2"
+    },
+    {
+      "old": "build\\uno60\\core\\wiring_pulse.S.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\wiring_pulse.S.d",
+      "sha256": "226c2e0392c823b0b51fbad6a3e3cc708cd57af3c535e5af36e0437b6738b5bc"
+    },
+    {
+      "old": "build\\uno60\\core\\wiring_pulse.S.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\wiring_pulse.S.o",
+      "sha256": "8d13f0db3710be5d15c1d829419c72f359230e19ab184916d343caa74136ee36"
+    },
+    {
+      "old": "build\\uno60\\core\\wiring_shift.c.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\wiring_shift.c.d",
+      "sha256": "bc01e870f2ba574121f7ee93684efb75b0d39e87ef5393d9b9e7b0ae24e516cc"
+    },
+    {
+      "old": "build\\uno60\\core\\wiring_shift.c.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\wiring_shift.c.o",
+      "sha256": "37f14e622fff7ed61865ba41a33efec30ef580c6fcd348cee7f39ac922f44012"
+    },
+    {
+      "old": "build\\uno60\\core\\WMath.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\WMath.cpp.d",
+      "sha256": "ec6419a6ab6738c19d1107926379c17c0b3dfb7f9743afaf01b4e18b476233bf"
+    },
+    {
+      "old": "build\\uno60\\core\\WMath.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\WMath.cpp.o",
+      "sha256": "2d067a6b0c4f177ac39854616ad5333ef28ab385e9768a36732ed96203c817fb"
+    },
+    {
+      "old": "build\\uno60\\core\\WString.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\core\\WString.cpp.d",
+      "sha256": "b8060e9c8899f46cea8d6135b63f4902a97f50ee6f07d77fc733b41ea94ec3e9"
+    },
+    {
+      "old": "build\\uno60\\core\\WString.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\core\\WString.cpp.o",
+      "sha256": "e9e686e7184f7ec1cd5cdc1bdee022bb90a0dd357780021fc0c1ad98433055f7"
+    },
+    {
+      "old": "build\\uno60\\sketch\\acquisition_config.h",
+      "new": "Concept Microwave\\build\\uno60\\sketch\\acquisition_config.h",
+      "sha256": "33e9d229cd8c3762e02fc30b7c3a7718ce853c2583d555d34baa3256161e96e7"
+    },
+    {
+      "old": "build\\uno60\\sketch\\drinkwatch_prototype.ino.cpp",
+      "new": "Concept Microwave\\build\\uno60\\sketch\\drinkwatch_prototype.ino.cpp",
+      "sha256": "842c536049dafd215549b3f1fdbf44db05b342cb27edf19e59981c62e3d67f7d"
+    },
+    {
+      "old": "build\\uno60\\sketch\\drinkwatch_prototype.ino.cpp.d",
+      "new": "Concept Microwave\\build\\uno60\\sketch\\drinkwatch_prototype.ino.cpp.d",
+      "sha256": "a771744974c629af71e5a1cb89296bd80ff67608875bce7fcc9d0e8cf7905ee1"
+    },
+    {
+      "old": "build\\uno60\\sketch\\drinkwatch_prototype.ino.cpp.merged",
+      "new": "Concept Microwave\\build\\uno60\\sketch\\drinkwatch_prototype.ino.cpp.merged",
+      "sha256": "243e604abc30d2d6cf50ae979ebac5acd25aa831d55a9872549c46430f4e1e8b"
+    },
+    {
+      "old": "build\\uno60\\sketch\\drinkwatch_prototype.ino.cpp.merged.libsdetect.d",
+      "new": "Concept Microwave\\build\\uno60\\sketch\\drinkwatch_prototype.ino.cpp.merged.libsdetect.d",
+      "sha256": "3802ecf5bfe12aaf4d87ab3fba2bd8c49abeabcd5a1124bec717816a46b1d5f7"
+    },
+    {
+      "old": "build\\uno60\\sketch\\drinkwatch_prototype.ino.cpp.o",
+      "new": "Concept Microwave\\build\\uno60\\sketch\\drinkwatch_prototype.ino.cpp.o",
+      "sha256": "1137c7460fc275d7ff8b5540ebb2d4a5199ab8e5a7875fb6eeb4f0deba5fdb6f"
+    },
+    {
+      "old": "build\\uno60\\sketch\\signal_processing.h",
+      "new": "Concept Microwave\\build\\uno60\\sketch\\signal_processing.h",
+      "sha256": "fa5822c4dd0dff2f17a5b05a7f2dcd8e40004f1602bfefd868acaaf6d6bc45a7"
+    },
+    {
+      "old": "build\\uno50\\core\\abi.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\abi.cpp.d",
+      "sha256": "6aa25e4a8032fc3a41ce7e51f19aee75403c79ec55264ce8fdec5959d7c6850a"
+    },
+    {
+      "old": "build\\uno50\\core\\abi.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\abi.cpp.o",
+      "sha256": "0b45fff86d75bf674ce6a48cad877959e39779b644542f7386b41053a1b52147"
+    },
+    {
+      "old": "build\\uno50\\core\\CDC.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\CDC.cpp.d",
+      "sha256": "b0cb4b57923300b1065596c30fbdb20b67420e0d3033f0bd307da48cdb2610c8"
+    },
+    {
+      "old": "build\\uno50\\core\\CDC.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\CDC.cpp.o",
+      "sha256": "0ed501fb748561b3067940ab2e0b6c9a6b97124ae03525410a43c5595b0106f1"
+    },
+    {
+      "old": "build\\uno50\\core\\core.a",
+      "new": "Concept Microwave\\build\\uno50\\core\\core.a",
+      "sha256": "58975eb8cf20533de867c462b12df52bfacc255586573264a3eeedb20e5b0563"
+    },
+    {
+      "old": "build\\uno50\\core\\HardwareSerial.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\HardwareSerial.cpp.d",
+      "sha256": "1e1491cd35039cf024f3273897f9800b74ced5c0043e9b0d2e141c280ed9028f"
+    },
+    {
+      "old": "build\\uno50\\core\\HardwareSerial.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\HardwareSerial.cpp.o",
+      "sha256": "028bce67f3f89ee635e6f7ff1d91cf4f539cd523c55c4a0159af121f8e09a8df"
+    },
+    {
+      "old": "build\\uno50\\core\\HardwareSerial0.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\HardwareSerial0.cpp.d",
+      "sha256": "3f88a414382ac5f2937e5f8f760cf26a75fa9a225f63dc8642838c23a1cd6955"
+    },
+    {
+      "old": "build\\uno50\\core\\HardwareSerial0.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\HardwareSerial0.cpp.o",
+      "sha256": "08bc2be9b4bc169c047f84353ab556c31c7b8f1221079537f6990e0c2a725122"
+    },
+    {
+      "old": "build\\uno50\\core\\HardwareSerial1.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\HardwareSerial1.cpp.d",
+      "sha256": "44d483e84f73117438c7383bd8963d8289e3c293d728403efc08a8386111086e"
+    },
+    {
+      "old": "build\\uno50\\core\\HardwareSerial1.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\HardwareSerial1.cpp.o",
+      "sha256": "036aa29cacb8ab4d6754b4bbaff790e424647ec5be952797634dbce29ae0cc92"
+    },
+    {
+      "old": "build\\uno50\\core\\HardwareSerial2.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\HardwareSerial2.cpp.d",
+      "sha256": "5b9f07de20623a0b918bc378ed8efae8b22824a7ed1af934657678a9690381d0"
+    },
+    {
+      "old": "build\\uno50\\core\\HardwareSerial2.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\HardwareSerial2.cpp.o",
+      "sha256": "e025aa2308b0ea402677466f1f0053ea556580aaf87335ee5836ec61b510fdfc"
+    },
+    {
+      "old": "build\\uno50\\core\\HardwareSerial3.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\HardwareSerial3.cpp.d",
+      "sha256": "8cb64209ccfabda555064cf10a7fbf1b42164bed721187d10db1669a1587c2aa"
+    },
+    {
+      "old": "build\\uno50\\core\\HardwareSerial3.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\HardwareSerial3.cpp.o",
+      "sha256": "b9caf13cd79efdbfaee1c2568180a8e833c5155ebab034b415855a33d6967d90"
+    },
+    {
+      "old": "build\\uno50\\core\\hooks.c.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\hooks.c.d",
+      "sha256": "b0f613d62d8f147d0334eef0bbaf3560e4aaa94f3bb4b52213046cd719119cd6"
+    },
+    {
+      "old": "build\\uno50\\core\\hooks.c.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\hooks.c.o",
+      "sha256": "719cdbf9bf8faf7cd8731f0c69f73210b61a37695f16ba622245afa04ddd3473"
+    },
+    {
+      "old": "build\\uno50\\core\\IPAddress.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\IPAddress.cpp.d",
+      "sha256": "d434ff8bdd961410cfdc4baf50f846b5342e09b9a0374aa1b91fb67da9eb4f41"
+    },
+    {
+      "old": "build\\uno50\\core\\IPAddress.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\IPAddress.cpp.o",
+      "sha256": "ab568ce8871a9a23f677e2aafe5a16b55fe711b2a1422aa1ce677e75e94a4ba9"
+    },
+    {
+      "old": "build\\uno50\\core\\main.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\main.cpp.d",
+      "sha256": "ee7ade817e3db0631eb147ec541cf2b2186149fea9cee652112cd7ef698de483"
+    },
+    {
+      "old": "build\\uno50\\core\\main.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\main.cpp.o",
+      "sha256": "5888b7cac966843893f7397f690bc6c4d7ee47ec153c99429caa170f6d24a27e"
+    },
+    {
+      "old": "build\\uno50\\core\\new.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\new.cpp.d",
+      "sha256": "01418718f97e0227435f4748f62436b3ebf8d69236f8829bcdcabd387322969a"
+    },
+    {
+      "old": "build\\uno50\\core\\new.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\new.cpp.o",
+      "sha256": "483e99c405424118bf1b8057847c79bbfa7abc419652bb5e682b161337f02576"
+    },
+    {
+      "old": "build\\uno50\\core\\PluggableUSB.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\PluggableUSB.cpp.d",
+      "sha256": "7ce7f441f1d8c2e765361e5913a9d9bdaf5dfef8f9347ba98a370aa89dc21581"
+    },
+    {
+      "old": "build\\uno50\\core\\PluggableUSB.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\PluggableUSB.cpp.o",
+      "sha256": "d5dcf4465349a19b0e42ccd8b199f8d84239d97b7b76c65463d2c0e07fb0e007"
+    },
+    {
+      "old": "build\\uno50\\core\\Print.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\Print.cpp.d",
+      "sha256": "0186ed9bed6bf3dee49f143aa4cfff5eda177cf28c1d69782cd49bf4ec5d76a3"
+    },
+    {
+      "old": "build\\uno50\\core\\Print.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\Print.cpp.o",
+      "sha256": "f3f280448f74ad829fc320874f1814e8f1fb034dbaa9ea24e15819e17e090e6f"
+    },
+    {
+      "old": "build\\uno50\\core\\Stream.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\Stream.cpp.d",
+      "sha256": "ef38a460de823769e3e043f295d1a28bf63217c564660b72d73992770eb6f2a0"
+    },
+    {
+      "old": "build\\uno50\\core\\Stream.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\Stream.cpp.o",
+      "sha256": "b79d77670189ea87a5bc9501c698d5e6975a927bc4dd6783a4b1fb2f943344d2"
+    },
+    {
+      "old": "build\\uno50\\core\\Tone.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\Tone.cpp.d",
+      "sha256": "4f66836b42e795de94c27fad2b1a134f9774b47056edd5885314d8c9b0b961eb"
+    },
+    {
+      "old": "build\\uno50\\core\\Tone.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\Tone.cpp.o",
+      "sha256": "1653eb6acc0c2e1eb0647b8b6733130b585af9f2421f17c5acafba9f3a6c6e5e"
+    },
+    {
+      "old": "build\\uno50\\core\\USBCore.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\USBCore.cpp.d",
+      "sha256": "1ee06002050740436279242f457cd3dc645a7dcd63c96e05f7e2a10619dda166"
+    },
+    {
+      "old": "build\\uno50\\core\\USBCore.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\USBCore.cpp.o",
+      "sha256": "21b54b364218a6074dbc65f606e2ddecfc92daf5eee63d91135e1438381cfe42"
+    },
+    {
+      "old": "build\\uno50\\core\\WInterrupts.c.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\WInterrupts.c.d",
+      "sha256": "a21cd7e70cacfef3f50cf0fc1e17b1452d781a1b577e2eeb448845fbc7b8d6a5"
+    },
+    {
+      "old": "build\\uno50\\core\\WInterrupts.c.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\WInterrupts.c.o",
+      "sha256": "02e3114370c4c222a7c8a028655ceb0951fd23c403cdedf890b640cf436885fc"
+    },
+    {
+      "old": "build\\uno50\\core\\wiring.c.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\wiring.c.d",
+      "sha256": "3fcc92c154a1e2c57cacbc11398a781f33cbcae05a50215e39e19015696111eb"
+    },
+    {
+      "old": "build\\uno50\\core\\wiring.c.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\wiring.c.o",
+      "sha256": "1a627d13937445a16b36f4125c300a215ac3aeb528c2c20fae5da696e955f809"
+    },
+    {
+      "old": "build\\uno50\\core\\wiring_analog.c.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\wiring_analog.c.d",
+      "sha256": "b5663d720bd5bb80a87fc12ab8cf94245d6b9fe4bdbc1e8d66950e792778896f"
+    },
+    {
+      "old": "build\\uno50\\core\\wiring_analog.c.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\wiring_analog.c.o",
+      "sha256": "c0169ab40633ae453b873e9d4f0bc95997a8d38e995fae3a5ba72ca74458e14b"
+    },
+    {
+      "old": "build\\uno50\\core\\wiring_digital.c.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\wiring_digital.c.d",
+      "sha256": "e83d1ec8fda55d89e359c5bc1c21be6666c3161703b3e6908d48668f65e894ba"
+    },
+    {
+      "old": "build\\uno50\\core\\wiring_digital.c.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\wiring_digital.c.o",
+      "sha256": "bbca00ceb52b2326e1a7d906f7b6c389f65f2077072afb080c1e3f03208f96bd"
+    },
+    {
+      "old": "build\\uno50\\core\\wiring_pulse.c.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\wiring_pulse.c.d",
+      "sha256": "09cc67b43fd352246c95a3b58a6c25d7b8eda98ee4d27e9a9eab55782275fbae"
+    },
+    {
+      "old": "build\\uno50\\core\\wiring_pulse.c.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\wiring_pulse.c.o",
+      "sha256": "9a025d625f3720c5d2d3b1a54c48430f2f1b4ed87dd1fd9917bb6927b9ea89e7"
+    },
+    {
+      "old": "build\\uno50\\core\\wiring_pulse.S.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\wiring_pulse.S.d",
+      "sha256": "af6ff72815b2f33619bc223fcacc5196cce9e9df85ac2abe0cff6cc57274e818"
+    },
+    {
+      "old": "build\\uno50\\core\\wiring_pulse.S.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\wiring_pulse.S.o",
+      "sha256": "8d13f0db3710be5d15c1d829419c72f359230e19ab184916d343caa74136ee36"
+    },
+    {
+      "old": "build\\uno50\\core\\wiring_shift.c.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\wiring_shift.c.d",
+      "sha256": "c0cfafe88c9c7e069b14649b09e6d1e112b5b10e8b449eefa48fc04fb16e87f9"
+    },
+    {
+      "old": "build\\uno50\\core\\wiring_shift.c.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\wiring_shift.c.o",
+      "sha256": "e516f8c5a9fec3d77f1220c584834c225780e3d26114a926dc8dc1203876fca2"
+    },
+    {
+      "old": "build\\uno50\\core\\WMath.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\WMath.cpp.d",
+      "sha256": "653ce89791bb140328424ad0ab89c9b891f5d147a2d10496795e1538a4cd6b1e"
+    },
+    {
+      "old": "build\\uno50\\core\\WMath.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\WMath.cpp.o",
+      "sha256": "45354f5bc0160c0eca136275693c4d338bfc0220c989ed49bed3cad9d5d8383b"
+    },
+    {
+      "old": "build\\uno50\\core\\WString.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\core\\WString.cpp.d",
+      "sha256": "75a80f67be6ed0c9d7673da1ac10d403300fb641c86392a0b63f2c4956b02cd5"
+    },
+    {
+      "old": "build\\uno50\\core\\WString.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\core\\WString.cpp.o",
+      "sha256": "1a7792628c4f205869fd0e5f120225377d31e2e56231c936d76b1e804989f42b"
+    },
+    {
+      "old": "build\\uno50\\sketch\\acquisition_config.h",
+      "new": "Concept Microwave\\build\\uno50\\sketch\\acquisition_config.h",
+      "sha256": "33e9d229cd8c3762e02fc30b7c3a7718ce853c2583d555d34baa3256161e96e7"
+    },
+    {
+      "old": "build\\uno50\\sketch\\drinkwatch_prototype.ino.cpp",
+      "new": "Concept Microwave\\build\\uno50\\sketch\\drinkwatch_prototype.ino.cpp",
+      "sha256": "842c536049dafd215549b3f1fdbf44db05b342cb27edf19e59981c62e3d67f7d"
+    },
+    {
+      "old": "build\\uno50\\sketch\\drinkwatch_prototype.ino.cpp.d",
+      "new": "Concept Microwave\\build\\uno50\\sketch\\drinkwatch_prototype.ino.cpp.d",
+      "sha256": "3536bdda1c91d0053d6c5a6f63a992e79e1ca54a66582347ed839f17c0914571"
+    },
+    {
+      "old": "build\\uno50\\sketch\\drinkwatch_prototype.ino.cpp.merged",
+      "new": "Concept Microwave\\build\\uno50\\sketch\\drinkwatch_prototype.ino.cpp.merged",
+      "sha256": "243e604abc30d2d6cf50ae979ebac5acd25aa831d55a9872549c46430f4e1e8b"
+    },
+    {
+      "old": "build\\uno50\\sketch\\drinkwatch_prototype.ino.cpp.merged.libsdetect.d",
+      "new": "Concept Microwave\\build\\uno50\\sketch\\drinkwatch_prototype.ino.cpp.merged.libsdetect.d",
+      "sha256": "7978af9ce6374c17e0a133fa68ca1a74921ea48ccd11832a59658b05ceb55289"
+    },
+    {
+      "old": "build\\uno50\\sketch\\drinkwatch_prototype.ino.cpp.o",
+      "new": "Concept Microwave\\build\\uno50\\sketch\\drinkwatch_prototype.ino.cpp.o",
+      "sha256": "b69472e081c66536aadd4db6c64079bb3dd23915fc9a4c9582afbc0fbcc6c130"
+    },
+    {
+      "old": "build\\uno50\\sketch\\signal_processing.h",
+      "new": "Concept Microwave\\build\\uno50\\sketch\\signal_processing.h",
+      "sha256": "fa5822c4dd0dff2f17a5b05a7f2dcd8e40004f1602bfefd868acaaf6d6bc45a7"
+    },
+    {
+      "old": "build\\uno\\core\\abi.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\abi.cpp.d",
+      "sha256": "21eb3815a2bc95ae318c8bd4008f9142f1ac7d204652fe95c4678544adcf33c2"
+    },
+    {
+      "old": "build\\uno\\core\\abi.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\abi.cpp.o",
+      "sha256": "acf8452edbce6c6810cff87fe12eb7d918caa833bef7833355b06d4df9be7507"
+    },
+    {
+      "old": "build\\uno\\core\\CDC.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\CDC.cpp.d",
+      "sha256": "d49249b3251c6f5074c1c6760fb9b1d096b5cb27b0f4e9d87649c2f75782b367"
+    },
+    {
+      "old": "build\\uno\\core\\CDC.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\CDC.cpp.o",
+      "sha256": "479074370ef3fe98f831eb8709125abc274ab87152cc03bc3c9605d5a9556f98"
+    },
+    {
+      "old": "build\\uno\\core\\core.a",
+      "new": "Concept Microwave\\build\\uno\\core\\core.a",
+      "sha256": "7e658fc5b42c815936b7973de2791fcf0b46276d29cf1db9f6f1443b0c1390f6"
+    },
+    {
+      "old": "build\\uno\\core\\HardwareSerial.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\HardwareSerial.cpp.d",
+      "sha256": "a2e633077a52fe623bf2f67b46a2b0594fb8d81c313458954343cacf070cab7f"
+    },
+    {
+      "old": "build\\uno\\core\\HardwareSerial.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\HardwareSerial.cpp.o",
+      "sha256": "482e7dedcadc1391ff78e6db81e9faa2b91a9a6063637356ec8c521cf26e4867"
+    },
+    {
+      "old": "build\\uno\\core\\HardwareSerial0.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\HardwareSerial0.cpp.d",
+      "sha256": "9ac733aac4e49647a266b8525c9c0badeb2299713eb0627344e6ac592643ca8d"
+    },
+    {
+      "old": "build\\uno\\core\\HardwareSerial0.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\HardwareSerial0.cpp.o",
+      "sha256": "997caa4de15bde558ad8050e3b64603b39fc380caae4a1348c5f0eeeb81992bd"
+    },
+    {
+      "old": "build\\uno\\core\\HardwareSerial1.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\HardwareSerial1.cpp.d",
+      "sha256": "bc3744008038f970177deee3dc849d10668ccb7851c263c07a6ffa21ba974efc"
+    },
+    {
+      "old": "build\\uno\\core\\HardwareSerial1.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\HardwareSerial1.cpp.o",
+      "sha256": "3a9e7e75e192f0b115f067ddd9921df3d6def0cf3d1b8cd4867c7acdc32107cb"
+    },
+    {
+      "old": "build\\uno\\core\\HardwareSerial2.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\HardwareSerial2.cpp.d",
+      "sha256": "2e1fa5b7ad4931335e8fc0a5bfcbf569973d4639d7dfd5615adb6960b374d0a9"
+    },
+    {
+      "old": "build\\uno\\core\\HardwareSerial2.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\HardwareSerial2.cpp.o",
+      "sha256": "4ac91f1f58662c5cc1f2eae14fb62bd0365e069b834bde3215af2abb67d2e0af"
+    },
+    {
+      "old": "build\\uno\\core\\HardwareSerial3.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\HardwareSerial3.cpp.d",
+      "sha256": "7dafe5b826f9ad22bb5538b3cab1dfb3bae0cfb45cb64613fa83d5a0212c232e"
+    },
+    {
+      "old": "build\\uno\\core\\HardwareSerial3.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\HardwareSerial3.cpp.o",
+      "sha256": "a8cac4532621b10b5d6615ffea5c202533d8ab74ca6268ae6cb6a5f9af5fe98c"
+    },
+    {
+      "old": "build\\uno\\core\\hooks.c.d",
+      "new": "Concept Microwave\\build\\uno\\core\\hooks.c.d",
+      "sha256": "69d795fdcd1fcadf43eb8f6c9ef826d736a28555a6c5dc4b538b5fce015e223a"
+    },
+    {
+      "old": "build\\uno\\core\\hooks.c.o",
+      "new": "Concept Microwave\\build\\uno\\core\\hooks.c.o",
+      "sha256": "2af54472be6177a653916e93e6347779431882258a3f17ace77120166c47b89e"
+    },
+    {
+      "old": "build\\uno\\core\\IPAddress.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\IPAddress.cpp.d",
+      "sha256": "96a1d27ee084f6699a0fdb31048a349b47540b6794992f53f2b46b824cadb8ec"
+    },
+    {
+      "old": "build\\uno\\core\\IPAddress.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\IPAddress.cpp.o",
+      "sha256": "20a539e9e1a22bd0609e82763f5f88e6fe995dc4b0af28acf72e004213d3176e"
+    },
+    {
+      "old": "build\\uno\\core\\main.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\main.cpp.d",
+      "sha256": "422318c17320bd296c12f60987c6e7d57a4e7b82ce2e5bb8cdd8d6bb322ef63a"
+    },
+    {
+      "old": "build\\uno\\core\\main.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\main.cpp.o",
+      "sha256": "8a53cfa0581baa3c90d136e8ba81ff7981b89ae06c2719fe288fd2fa01ffacf9"
+    },
+    {
+      "old": "build\\uno\\core\\new.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\new.cpp.d",
+      "sha256": "a8441f857c9b4d02a54c082adc4533faac193c19472e4ee21a463492a9ed9b8e"
+    },
+    {
+      "old": "build\\uno\\core\\new.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\new.cpp.o",
+      "sha256": "40ac59ded15131bacea2d2098789fa3e69e0d4d488f591d938f579896fcdd8e0"
+    },
+    {
+      "old": "build\\uno\\core\\PluggableUSB.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\PluggableUSB.cpp.d",
+      "sha256": "afdfc8d065ed3ab1ab3d0e1cf64d3a7a6c7b58c1f74a97cabb5cb0b698ea8c05"
+    },
+    {
+      "old": "build\\uno\\core\\PluggableUSB.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\PluggableUSB.cpp.o",
+      "sha256": "783fdd0ce95e303cea651f9523f449fdf5aa662d630eb59b8403e6fa389045ed"
+    },
+    {
+      "old": "build\\uno\\core\\Print.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\Print.cpp.d",
+      "sha256": "0b1af71869f946f913c54879150f8f0d8b776a2ce2f8a8421c4216bd0360eb9a"
+    },
+    {
+      "old": "build\\uno\\core\\Print.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\Print.cpp.o",
+      "sha256": "2b349e6066428c32742731174116a1b04accded81769077866042804193e0291"
+    },
+    {
+      "old": "build\\uno\\core\\Stream.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\Stream.cpp.d",
+      "sha256": "8f57c63e0c89f8d586379c49ddad027fed392749835f504843a191c34520342e"
+    },
+    {
+      "old": "build\\uno\\core\\Stream.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\Stream.cpp.o",
+      "sha256": "80b5ada3dc9384697be28d631a3aa223e1963b983bfd1386a0d5908ccfad7513"
+    },
+    {
+      "old": "build\\uno\\core\\Tone.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\Tone.cpp.d",
+      "sha256": "a23bbc25ee4849cffb08505227d5c360e23923405e8d6187fc8c259ca1ce96a0"
+    },
+    {
+      "old": "build\\uno\\core\\Tone.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\Tone.cpp.o",
+      "sha256": "dc50d07c37109b6bfc608dc8d5801b5ecfa0b465bf1c1f4793c42db019e3457e"
+    },
+    {
+      "old": "build\\uno\\core\\USBCore.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\USBCore.cpp.d",
+      "sha256": "39e9e23ec417504d2b71293d332e5705d748f93a55958e223abe56285f935b5c"
+    },
+    {
+      "old": "build\\uno\\core\\USBCore.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\USBCore.cpp.o",
+      "sha256": "2b017e6bac81983b7c2c3678e8a6482d8c04a13e2c77cddb9321c27999ff3911"
+    },
+    {
+      "old": "build\\uno\\core\\WInterrupts.c.d",
+      "new": "Concept Microwave\\build\\uno\\core\\WInterrupts.c.d",
+      "sha256": "ccb02b74ecb7e54dd22c8c1c1cfe147b5b7f89bd8403340f34ee0af8312d7dbe"
+    },
+    {
+      "old": "build\\uno\\core\\WInterrupts.c.o",
+      "new": "Concept Microwave\\build\\uno\\core\\WInterrupts.c.o",
+      "sha256": "9b6cf7d82757b22f2a132f4d20692bc9bb7a945b1b7a199654b4609da903462f"
+    },
+    {
+      "old": "build\\uno\\core\\wiring.c.d",
+      "new": "Concept Microwave\\build\\uno\\core\\wiring.c.d",
+      "sha256": "b5645e6793b6a00bb8a7a03587a09fa8d493493f603b8b97d4937b84ae705aa7"
+    },
+    {
+      "old": "build\\uno\\core\\wiring.c.o",
+      "new": "Concept Microwave\\build\\uno\\core\\wiring.c.o",
+      "sha256": "d0197962db099e335c9b8d2acaf5b3e44ff908e018d2c52cbc9045770a88e10d"
+    },
+    {
+      "old": "build\\uno\\core\\wiring_analog.c.d",
+      "new": "Concept Microwave\\build\\uno\\core\\wiring_analog.c.d",
+      "sha256": "84057fa94885569846ab5cb039622788c1579fd12357c78ac21c9ded366fd3cf"
+    },
+    {
+      "old": "build\\uno\\core\\wiring_analog.c.o",
+      "new": "Concept Microwave\\build\\uno\\core\\wiring_analog.c.o",
+      "sha256": "78e67c5fb700eddcd67c37233aa50e26f5683db4fedbcdab7549d4eaf6fcd247"
+    },
+    {
+      "old": "build\\uno\\core\\wiring_digital.c.d",
+      "new": "Concept Microwave\\build\\uno\\core\\wiring_digital.c.d",
+      "sha256": "4b7cbe46979230e09e1e2ba8bd2bc22023442ccf6535a12a9f8a159a03c20370"
+    },
+    {
+      "old": "build\\uno\\core\\wiring_digital.c.o",
+      "new": "Concept Microwave\\build\\uno\\core\\wiring_digital.c.o",
+      "sha256": "8239db3fd10237f1eab170b7ee89bdfa119c6f1a84c4e44ce430afae2738ee1c"
+    },
+    {
+      "old": "build\\uno\\core\\wiring_pulse.c.d",
+      "new": "Concept Microwave\\build\\uno\\core\\wiring_pulse.c.d",
+      "sha256": "cd4d9933238080e013d2b2ff6bcf542de93a01728b9a1449f0130bc3eb2195f5"
+    },
+    {
+      "old": "build\\uno\\core\\wiring_pulse.c.o",
+      "new": "Concept Microwave\\build\\uno\\core\\wiring_pulse.c.o",
+      "sha256": "f220d043a3273de749ef2547c752bdff618e482e15b0c2628a8e3ed8b5a9bfc3"
+    },
+    {
+      "old": "build\\uno\\core\\wiring_pulse.S.d",
+      "new": "Concept Microwave\\build\\uno\\core\\wiring_pulse.S.d",
+      "sha256": "f052599538e3dc9fbac18e99ffec3aa473ac02559a1c5db4acbd047a084b2332"
+    },
+    {
+      "old": "build\\uno\\core\\wiring_pulse.S.o",
+      "new": "Concept Microwave\\build\\uno\\core\\wiring_pulse.S.o",
+      "sha256": "8d13f0db3710be5d15c1d829419c72f359230e19ab184916d343caa74136ee36"
+    },
+    {
+      "old": "build\\uno\\core\\wiring_shift.c.d",
+      "new": "Concept Microwave\\build\\uno\\core\\wiring_shift.c.d",
+      "sha256": "13f63e8e514382d677a55b3ccecdf04c017e2c334462a03ae639da6436971e90"
+    },
+    {
+      "old": "build\\uno\\core\\wiring_shift.c.o",
+      "new": "Concept Microwave\\build\\uno\\core\\wiring_shift.c.o",
+      "sha256": "68b068b9802b9ee4c6a2c6b957a3614d5bf23727b3b6ba8c424e126dc2091970"
+    },
+    {
+      "old": "build\\uno\\core\\WMath.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\WMath.cpp.d",
+      "sha256": "2e8e88c5d80be751a6baad682e24d919a47ffeae181166a0e56e2201a1bf5d5a"
+    },
+    {
+      "old": "build\\uno\\core\\WMath.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\WMath.cpp.o",
+      "sha256": "af14643ce458fbc4d45c53a913f559bd83f5f7cc85041318c79895433e34fd58"
+    },
+    {
+      "old": "build\\uno\\core\\WString.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\core\\WString.cpp.d",
+      "sha256": "05ce714c9a6e47874b1a86abfec55ef165a391bd563babe006fa974d4d84932d"
+    },
+    {
+      "old": "build\\uno\\core\\WString.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\core\\WString.cpp.o",
+      "sha256": "9ec0cc0d7a590cb94fb10b427b1070310c1c70cfe8b422b13d714ebb85b3022f"
+    },
+    {
+      "old": "build\\uno\\sketch\\acquisition_config.h",
+      "new": "Concept Microwave\\build\\uno\\sketch\\acquisition_config.h",
+      "sha256": "33e9d229cd8c3762e02fc30b7c3a7718ce853c2583d555d34baa3256161e96e7"
+    },
+    {
+      "old": "build\\uno\\sketch\\drinkwatch_prototype.ino.cpp",
+      "new": "Concept Microwave\\build\\uno\\sketch\\drinkwatch_prototype.ino.cpp",
+      "sha256": "097f6eee2a342a455366030e30c3d121f542f311cc3d2ac699c7fec046b0b79f"
+    },
+    {
+      "old": "build\\uno\\sketch\\drinkwatch_prototype.ino.cpp.d",
+      "new": "Concept Microwave\\build\\uno\\sketch\\drinkwatch_prototype.ino.cpp.d",
+      "sha256": "54df4fda9f8f92420da6faafb7ddea9285ec341409b56acf10e8f3adba72a9f2"
+    },
+    {
+      "old": "build\\uno\\sketch\\drinkwatch_prototype.ino.cpp.merged",
+      "new": "Concept Microwave\\build\\uno\\sketch\\drinkwatch_prototype.ino.cpp.merged",
+      "sha256": "fb74a558cac74c5f6e3ff6a1fb0132e5cffb2ae94b77c2b96849581aa8e3d1a7"
+    },
+    {
+      "old": "build\\uno\\sketch\\drinkwatch_prototype.ino.cpp.merged.libsdetect.d",
+      "new": "Concept Microwave\\build\\uno\\sketch\\drinkwatch_prototype.ino.cpp.merged.libsdetect.d",
+      "sha256": "ae8a28b90d0ea6bc6fd8be2c96de89b4c739bc5d3a756442ade771a0a6a9a15a"
+    },
+    {
+      "old": "build\\uno\\sketch\\drinkwatch_prototype.ino.cpp.o",
+      "new": "Concept Microwave\\build\\uno\\sketch\\drinkwatch_prototype.ino.cpp.o",
+      "sha256": "5df0c28dd7b9ec940bba883256da178a51b05f2c151e6c68f4878599a73a7097"
+    },
+    {
+      "old": "build\\uno\\sketch\\signal_processing.h",
+      "new": "Concept Microwave\\build\\uno\\sketch\\signal_processing.h",
+      "sha256": "fa5822c4dd0dff2f17a5b05a7f2dcd8e40004f1602bfefd868acaaf6d6bc45a7"
+    },
+    {
+      "old": "README.md",
+      "new": "Concept Microwave\\README.md",
+      "sha256": "5b1aa8516df2dded6c63a38488790741e28f4e008c800aba59911282f9e4e481"
+    },
+    {
+      "old": "CHANGELOG.md",
+      "new": "Concept Microwave\\CHANGELOG.md",
+      "sha256": "944e18417500f1007dd0bfa94e23f245f96314f375df258cc8e1dda5264da07c"
+    },
+    {
+      "old": ".github/copilot-instructions.md",
+      "new": "Concept Microwave\\archive-metadata\\.github\\copilot-instructions.md",
+      "sha256": "abea24f0d8237fbc70f3927a03cfe3ac89bc07623faafb95052343beab5601cc"
+    },
+    {
+      "old": ".github/workflows/validate.yml",
+      "new": "Concept Microwave\\archive-metadata\\.github\\workflows\\validate.yml",
+      "sha256": "9c75987bbbb263cc850d71c2f20449c2c5bc61fdf725d07826afef26081e1fd6"
+    },
+    {
+      "old": ".gitignore",
+      "new": "Concept Microwave\\archive-metadata\\.gitignore",
+      "sha256": "de0dfade8d2fecb5c7f069fadcf53411f085286dead69c8ed1dc74768f9f51a2"
+    },
+    {
+      "old": ".gitattributes",
+      "new": "Concept Microwave\\archive-metadata\\.gitattributes",
+      "sha256": "b1284f6141323b247eff831406dd99cb0250d34e86b488f207419c521c372614"
+    }
+  ],
+  "post_relocation_documentation_updates": [
+    {
+      "path": "Concept IR\\docs\\concepts\\expandable-rim-v1.md",
+      "current_sha256": "aa8caacfe2d01c7e64858d26b76295e38bf504ebcb05dc006e06e159a136f122",
+      "reason": "Documentation updated for concept locations/working directory only"
+    },
+    {
+      "path": "Concept Microwave\\docs\\testing.md",
+      "current_sha256": "7a0cfe6f784f651fe1638eb53415decf10726fef17ff9b3cad9405e67ed5225c",
+      "reason": "Documentation updated for concept locations/working directory only"
+    },
+    {
+      "path": "Concept Microwave\\README.md",
+      "current_sha256": "622eefcd3c8dafa4d5b8db6729e8901755b0cc32800d700869f067f4a017b3e6",
+      "reason": "Documentation updated for concept locations/working directory only"
+    }
+  ],
+  "verification": {
+    "inventory_files": 275,
+    "unchanged_bytes": 272,
+    "documented_path_only_edits": 3,
+    "missing_files": 0,
+    "unexpected_changes": 0
+  }
+}

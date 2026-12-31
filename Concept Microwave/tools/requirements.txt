@@ -1,0 +1,2 @@
+# Only required for live serial capture; generators and tests use the standard library.
+pyserial==3.5

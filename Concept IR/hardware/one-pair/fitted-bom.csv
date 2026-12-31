@@ -1,0 +1,25 @@
+Reference,Value,Quantity,Footprint,Status
+J1,XIAO RP2040 bench leads,1,,Provisional bench schematic
+R1,680,1,,Provisional bench schematic
+D1,TSAL6100,1,,Provisional bench schematic
+Q1,2N3904BU,1,,Provisional bench schematic
+R2,4.7k,1,,Provisional bench schematic
+R3,100k,1,,Provisional bench schematic
+C1,100n,1,,Provisional bench schematic
+R4,51k,1,,Provisional bench schematic
+R5,9.1k,1,,Provisional bench schematic
+C4,1u,1,,Provisional bench schematic
+D2,BPV10NF,1,,Provisional bench schematic
+U1,OPA381AIDGKR,1,,Provisional bench schematic
+R7,10k TRIAL,1,,Provisional bench schematic
+C5,100p TRIAL,1,,Provisional bench schematic
+C2,100n,1,,Provisional bench schematic
+C3,4.7u,1,,Provisional bench schematic
+R6,1k TRIAL,1,,Provisional bench schematic
+C6,1n TRIAL,1,,Provisional bench schematic
+TP1,VREF,1,,Provisional bench schematic
+TP2,TIA_OUT,1,,Provisional bench schematic
+TP3,ADC0,1,,Provisional bench schematic
+TP4,GND,1,,Provisional bench schematic
+TP5,+3V3,1,,Provisional bench schematic
+TP6,TX_C,1,,Provisional bench schematic

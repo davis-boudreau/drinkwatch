@@ -1,0 +1,23 @@
+# KiCad local state and recovery files (schematic/PDF/BOM remain versioned)
+*.kicad_prl
+*.lck
+~*.lck
+*-backups/
+_autosave-*
+*.bak
+fp-info-cache
+
+# Build/tool caches
+build/
+**/.history/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Measurements may contain large binary captures; commit selected results explicitly.
+**/data/*.bin
+**/data/*.csv
+!**/data/example*.csv

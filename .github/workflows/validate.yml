@@ -1,0 +1,41 @@
+name: Concept checks
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  infrared:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check active IR requirements and BOM
+        run: python "Concept IR/tools/validate_concept.py"
+      - name: Check reproducible one-pair KiCad sources
+        run: |
+          python "Concept IR/tools/generate_one_pair.py"
+          git diff --exit-code -- "Concept IR/hardware/one-pair"
+  microwave:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Concept Microwave
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Regenerate schematic, BOM and response
+        run: |
+          python tools/generate_hardware.py
+          python tools/analyze_design.py
+          git diff --exit-code -- hardware/drinkwatch hardware/bom.csv hardware/bom.md hardware/expected-connections.json firmware/drinkwatch_prototype/acquisition_config.h
+      - name: Check response and transport
+        run: python -m unittest discover -s tests -v
+      - name: Install Arduino CLI
+        uses: arduino/setup-arduino-cli@v2
+      - name: Compile both mains configurations
+        run: |
+          arduino-cli core update-index
+          arduino-cli core install arduino:avr@1.8.8
+          arduino-cli compile --fqbn arduino:avr:uno --warnings all firmware/drinkwatch_prototype
+          arduino-cli compile --fqbn arduino:avr:uno --warnings all --build-property build.extra_flags=-DDRINKWATCH_MAINS_HZ=50 firmware/drinkwatch_prototype

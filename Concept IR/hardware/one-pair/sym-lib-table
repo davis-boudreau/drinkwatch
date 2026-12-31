@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "DrinkwatchIR") (type "KiCad") (uri "${KIPRJMOD}/DrinkwatchIR.kicad_sym") (options "") (descr "One-pair IR bench symbols; footprints intentionally unassigned")))

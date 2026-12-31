@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "filename": "drinkwatch.kicad_pro",
+    "version": 1
+  },
+  "text_variables": {
+    "REVISION": "B",
+    "STATUS": "Prototype - not bench validated"
+  }
+}
